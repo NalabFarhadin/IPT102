@@ -1,0 +1,31 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       unnamed constraint on [dbo].[Medicine]
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The table [dbo].[Medicine] is being dropped and re-created since all non-computed columns within the table have been
+         redefined.
+
+** User actions
+     Drop
+       unnamed constraint on [dbo].[Medicine] (Primary Key)
+       [dbo].[Medicine] (Table)
+     Create
+       [dbo].[Medicine] (Table)
+       [dbo].[Medicine].[IX_Medicine_Code] (Index)
+       [dbo].[CreateMedicine] (Procedure)
+       [dbo].[DeleteMedicine] (Procedure)
+       [dbo].[GetMedicineByCode] (Procedure)
+       [dbo].[UpdateMedicine] (Procedure)
+
+** Supporting actions
+
+The table [dbo].[Medicine] is being dropped and re-created since all non-computed columns within the table have been redefined.
+If this deployment is executed, changes to [dbo].[Medicine] might introduce run-time errors in [dbo].[Create].
+If this deployment is executed, changes to [dbo].[Medicine] might introduce run-time errors in [dbo].[Delete].
+If this deployment is executed, changes to [dbo].[Medicine] might introduce run-time errors in [dbo].[Select].
+If this deployment is executed, changes to [dbo].[Medicine] might introduce run-time errors in [dbo].[Update].
+
